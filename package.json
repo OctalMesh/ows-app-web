@@ -96,7 +96,7 @@
     "@tanstack/eslint-plugin-query": "^5.108.1",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
-    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
     "@types/estree": "^1.0.9",
     "@types/hast": "^3.0.5",
     "@types/matter-js": "^0.20.2",
